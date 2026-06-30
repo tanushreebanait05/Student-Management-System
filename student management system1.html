@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Management System</title>
+
+<style>
+body{
+    body{
+    font-family:'Segoe UI',sans-serif;
+    margin:0;
+    background:#eef4ff;
+}
+
+header{
+    background:linear-gradient(135deg, #6A11CB, #2575FC);
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+nav{
+    background:#b6c7f7;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:18px;
+    font-size:17px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#dfce6e;
+}
+
+article{
+    padding:30px;
+    text-align:center;
+}
+
+img{
+    width:700px;
+    height:380px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(96, 47, 47, 0.3);
+}
+
+button,input[type=submit]{
+    background:#FD7E14;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover,
+input[type=submit]:hover{
+    background:#D95F02
+    transform:scale(1.05);
+}
+
+footer{
+    background:#1e3a8a;
+    color:white;
+    text-align:center;
+    padding:18px;
+    margin-top:20px;
+}
+
+table{
+    margin:auto;
+}
+
+td{
+    padding:10px;
+}
+
+input,select{
+    width:270px;
+    padding:10px;
+    border-radius:6px;
+    border:1px solid #bbb;
+}
+
+#page2{
+    display:none;
+}
+#register{
+    background:#eef5ff;
+    padding:60px 0;
+}
+
+.register-box{
+    width:450px;
+    margin:auto;
+    background:white;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+.register-box h2{
+    text-align:center;
+    color:#0d6efd;
+}
+
+.register-box p{
+    text-align:center;
+    color:gray;
+    margin-bottom:25px;
+}
+
+.input-box{
+    margin-bottom:18px;
+}
+
+.input-box label{
+    display:block;
+    font-weight:bold;
+    margin-bottom:6px;
+}
+
+.input-box input,
+.input-box select,
+.input-box textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:15px;
+    box-sizing:border-box;
+}
+
+.input-box input:focus,
+.input-box select:focus,
+.input-box textarea:focus{
+    border:2px solid #0d6efd;
+    outline:none;
+}
+
+button{
+    width:100%;
+    padding:14px;
+    background:#0d6efd;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:17px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#084298;
+}
+</style>
+
+<script>
+function showForm(){
+    document.getElementById("page1").style.display="none";
+    document.getElementById("page2").style.display="block";
+}
+
+function showHome(){
+    document.getElementById("page1").style.display="block";
+    document.getElementById("page2").style.display="none";
+}
+</script>
+
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+
+
+
+<header>
+<div id="page1">
+
+<header>
+<h1>🎓 Student Management System</h1>
+<p>Learning Today, Leading Tomorrow</p>
+</header>
+
+<nav>
+<a href="#">🏠 Home</a>
+<a href="#" onclick="showForm()">📝 Registration</a>
+</nav>
+
+<article>
+
+<h2>Welcome to Student Management System</h2>
+
+<p>
+Manage student registrations, records and academic information easily through our smart portal.
+</p>
+
+<img src="C:\Users\VICTUS\Downloads\downloadiygygyh.jpg" alt="Students">
+
+<br><br>
+
+<button onclick="showForm()">
+Register Now
+</button>
+
+</article>
+
+<footer>
+
+Copyright © 2026 Student Management System
+
+</footer>
+
+</div>
+</header>
+
+
+
+<!-- PAGE 2 -->
+
+<div id="page2">
+
+<header>
+<h1>Student Registration Form</h1>
+</header>
+
+<nav>
+<a href="#" onclick="showHome()">Home</a>
+<a href="#">Registration</a>
+</nav>
+
+<article>
+
+<form>
+    <section id="register">
+    <div class="register-box">
+
+        <h2>🎓 Student Registration</h2>
+        <p>Fill in your details to register.</p>
+
+        <form>
+
+            <div class="input-box">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="input-box">
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="input-box">
+                <label>Phone Number</label>
+                <input type="tel" placeholder="Enter your phone number" required>
+            </div>
+
+            <div class="input-box">
+                <label>Date of Birth</label>
+                <input type="date" required>
+            </div>
+
+            <div class="input-box">
+                <label>Gender</label>
+                <select required>
+                    <option>Select Gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div class="input-box">
+                <label>Course</label>
+                <select required>
+                    <option>Select Course</option>
+                    <option>BCA</option>
+                    <option>BBA</option>
+                    <option>B.Sc</option>
+                    <option>B.Com</option>
+                    <option>B.Tech</option>
+                </select>
+            </div>
+
+            <div class="input-box">
+                <label>Address</label>
+                <textarea rows="4" placeholder="Enter your address"></textarea>
+            </div>
+
+            <button type="submit">Register Now</button>
+
+        </form>
+
+    </div>
+</section>
+
